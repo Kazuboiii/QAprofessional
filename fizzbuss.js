@@ -11,3 +11,7 @@ function activity(number){
     else{
     console.log("What number even is this?");}
 }
+
+
+// write a function which takes arrary as a parameter, return only even numbers from that array
+// write a function which takes array as a string, return copunt of vowels from that string
